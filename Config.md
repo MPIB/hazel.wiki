@@ -1,5 +1,3 @@
-# Config
-
 Basic hazel configuration arguments can be given via command line.
 However no all options are available via command line arguments, as some options need a lot more configuration then it would be feasible to provide through a single line of text. This is why you may provide a configuration file for hazel via it's -c flag.
 
